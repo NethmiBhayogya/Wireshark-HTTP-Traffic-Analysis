@@ -47,9 +47,6 @@ Stopped the capture after the webpage loaded successfully.
 
 **Result:** Successfully captured network packets containing HTTP communication.
 
-**Screenshot:**
-
-![HTTP Traffic Capture](Screenshots/01_traffic_capture.png)
 
 ### Exercise 02: Filter HTTP Traffic
 
@@ -63,9 +60,6 @@ This filter displayed packets identified as HTTP traffic within the captured ses
 
 **Result:** Successfully identified HTTP requests and responses from the captured network traffic.
 
-**Screenshot:**
-
-![HTTP Display Filter](Screenshots/02_http_filter.png)
 
 ### Exercise 03: Analyze HTTP Requests
 
@@ -87,9 +81,6 @@ Inspected an HTTP GET request and examined its request headers.
 
 **Result:** Successfully examined HTTP request information and identified important request headers.
 
-**Screenshot:**
-
-![HTTP GET Request](Screenshots/03_http_get_request.png)
 
 ### Exercise 04: Analyze HTTP Responses
 
@@ -124,12 +115,6 @@ Observed headers included:
 
 **Result:** Successfully identified HTTP response status codes and examined server response headers.
 
-**Screenshots:**
-
-![HTTP 301 Response](Screenshots/04_http_response.png)
-
-![HTTP 200 Response](Screenshots/06_http_200_response.png)
-
 ### Exercise 05: Extract and Examine Payload Data
 
 Used the Wireshark Follow TCP Stream feature to inspect the communication between the browser and web server.
@@ -157,10 +142,6 @@ The raw TCP stream displayed compressed binary data instead of readable HTML.
 Also examined HTTP objects through Wireshark's Export Objects → HTTP feature.
 
 **Result:** Successfully inspected HTTP conversations and examined the transferred response payload.
-
-**Screenshot:**
-
-![TCP Stream Analysis](Screenshots/05_tcp_stream.png)
 
 ## Key Findings
 
